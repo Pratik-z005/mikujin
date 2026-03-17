@@ -1,0 +1,23 @@
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.loginBtn {
+  padding: 8px 10px;
+  cursor: pointer;
+  border: none;
+  color: #fff;
+  background-color: #1f9aff;
+  font-size: 0.9rem;
+  border-radius: 5px;
+  margin: 5px;
+}
+
+#signUp {
+  color: #1f9aff;
+  text-decoration: none;
+}

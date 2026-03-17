@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+.links {
+  text-decoration: none;
+  color: #fff;
+}
+
+.title {
+  margin-top: -100px;
+  margin-bottom: 20px;
+}
+
+.inputs {
+  padding: 7px 12px;
+}
+.inputs:focus {
+  outline: hidden;
+}
